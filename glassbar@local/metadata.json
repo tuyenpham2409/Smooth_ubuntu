@@ -1,0 +1,8 @@
+{
+  "uuid": "glassbar@local",
+  "name": "Smooth_ubuntu",
+  "description": "Thanh kính ở mép dưới: ứng dụng, nhạc, chỉ số máy và giới hạn Claude; Alt+Tab với ảnh lớn. Chạy cục bộ, tự tắt khi dùng pin.",
+  "shell-version": ["46"],
+  "settings-schema": "org.gnome.shell.extensions.glassbar",
+  "url": "https://github.com/tuyenpham2409/Smooth_ubuntu"
+}

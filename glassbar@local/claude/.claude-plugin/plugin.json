@@ -1,0 +1,1 @@
+{ "name": "glassbar-limit", "version": "0.1.0", "description": "Writes how much of the Claude limits is used to a file on this machine, for the bar of Smooth" }

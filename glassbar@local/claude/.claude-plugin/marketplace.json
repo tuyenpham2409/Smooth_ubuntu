@@ -1,0 +1,5 @@
+{
+  "name": "glassbar",
+  "owner": { "name": "glassbar" },
+  "plugins": [{ "name": "glassbar-limit", "source": "./", "description": "Claude limits for the bar of Smooth" }]
+}

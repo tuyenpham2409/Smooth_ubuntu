@@ -1,0 +1,1 @@
+<schemalist><schema id="org.local.lifecycle" path="/org/local/lifecycle/"><key name="bar-enabled" type="b"><default>true</default></key><key name="toggle-bar" type="as"><default>['&lt;Super&gt;g']</default></key></schema></schemalist>

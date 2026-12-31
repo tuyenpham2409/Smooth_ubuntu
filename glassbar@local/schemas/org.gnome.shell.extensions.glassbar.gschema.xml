@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.glassbar" path="/org/gnome/shell/extensions/glassbar/">
+    <key name="bar" type="b">
+      <default>true</default>
+      <summary>Show the bar in place of Ubuntu's dock</summary>
+    </key>
+    <key name="bar-autohide" type="b">
+      <default>true</default>
+      <summary>Let the bar step aside for windows</summary>
+    </key>
+    <key name="bar-icon-size" type="i">
+      <range min="28" max="64"/>
+      <default>56</default>
+      <summary>Largest size of the icons in the bar</summary>
+    </key>
+    <key name="enabled" type="b">
+      <default>true</default>
+      <summary>Switched on; it only shows while on AC power</summary>
+    </key>
+    <key name="glass" type="i">
+      <range min="0" max="2"/>
+      <default>2</default>
+      <summary>How clear the glass is, from dark to clear</summary>
+    </key>
+    <key name="switcher" type="b">
+      <default>true</default>
+      <summary>Show larger previews for Alt+Tab</summary>
+    </key>
+    <key name="toggle-shortcut" type="as">
+      <default>['&lt;Super&gt;g']</default>
+      <summary>Turn it on or off</summary>
+    </key>
+  </schema>
+</schemalist>

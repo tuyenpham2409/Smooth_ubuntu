@@ -1,0 +1,3 @@
+const {Gio,GLib}=imports.gi; let v=GLib.getenv('GB_BATT')==='1'; const X='<node><interface name="org.freedesktop.UPower"><property name="OnBattery" type="b" access="read"/></interface></node>', Y='<node><interface name="org.test.Mock"><method name="Set"><arg type="b" direction="in"/></method></interface></node>';
+const a=Gio.DBusExportedObject.wrapJSObject(X,{get OnBattery(){return v;}}), b=Gio.DBusExportedObject.wrapJSObject(Y,{Set(n){v=n;a.emit_property_changed('OnBattery',new GLib.Variant('b',v));}});
+a.export(Gio.DBus.session,'/org/freedesktop/UPower'); b.export(Gio.DBus.session,'/org/freedesktop/UPower'); Gio.bus_own_name(2,'org.freedesktop.UPower',0,null,null,null); new GLib.MainLoop(null,false).run();

@@ -1,0 +1,59 @@
+/* the button and its panel */
+.gb-button { spacing: 5px; }
+.gb-number { font-feature-settings: "tnum"; width: 2.6em; }
+.gb-degrees { width: 2.8em; }
+#panel .gb-high, .gb-high { color: #ffb454; }
+.gb-key { font-weight: normal; color: rgba(255, 255, 255, 0.6); }
+.gb-cog { border-radius: 999px; padding: 6px; margin: 0 8px; }
+.gb-cog:hover, .gb-cog:focus { background-color: rgba(138, 138, 138, 0.25); }
+.gb-cog:checked { background-color: rgba(138, 138, 138, 0.45); }
+
+.gb-page { width: 25em; spacing: 6px; padding: 6px; }
+.gb-card { background-color: rgba(138, 138, 138, 0.12); border-radius: 10px; padding: 10px 12px; }
+.gb-title { font-weight: bold; }
+.gb-small { font-size: 0.85em; }
+.gb-section { spacing: 6px; }
+.gb-line { spacing: 10px; }
+.gb-row { border-radius: 8px; padding: 4px 6px; }
+.gb-row:hover, .gb-row:focus { background-color: rgba(138, 138, 138, 0.2); }
+.gb-chips { spacing: 6px; }
+.gb-chip { border-radius: 999px; padding: 3px 10px; background-color: rgba(138, 138, 138, 0.2); }
+.gb-chip:hover, .gb-chip:focus { background-color: rgba(138, 138, 138, 0.35); }
+.gb-chip:checked { background-color: #0073e5; color: #ffffff; }
+
+/* the bar; the glass is dark in both styles, like the top bar */
+.gb-zone { padding: 6px 0 8px 0; }
+.gb-pieces { spacing: 8px; }
+.gb-shadow { border-radius: 999px; background-color: rgba(0, 0, 0, 0.2); box-shadow: 0 3px 14px 0 rgba(0, 0, 0, 0.45); }
+.gb-menu { -boxpointer-gap: 8px; }
+
+.gb-bar { padding: 4px 8px; spacing: 2px; }
+.gb-launcher { border-radius: 14px; color: #ffffff; }
+.gb-launcher:hover { background-color: rgba(255, 255, 255, 0.12); }
+.gb-launcher:checked { background-color: rgba(255, 255, 255, 0.16); }
+.gb-face { padding: 5px 4px 3px 4px; spacing: 2px; }
+.gb-dot { height: 3px; width: 5px; border-radius: 2px; background-color: rgba(255, 255, 255, 0.6); }
+.gb-launcher:checked .gb-dot { background-color: #6cb6ff; }
+
+.gb-media { padding: 0 16px 0 12px; spacing: 8px; color: #ffffff; }
+.gb-track { border-radius: 10px; color: #ffffff; }
+.gb-track-box { spacing: 10px; }
+.gb-song { font-weight: bold; font-size: 0.95em; }
+.gb-artist { font-size: 0.85em; }
+.gb-wave { spacing: 3px; }
+.gb-wave-bar { width: 3px; height: 1.2em; border-radius: 2px; background-color: #8fa8ff; }
+.gb-key-button { border-radius: 999px; padding: 6px; color: #ffffff; }
+.gb-key-button StIcon { icon-size: 0.9em; }
+.gb-key-button:hover, .gb-key-button:focus { background-color: rgba(255, 255, 255, 0.16); }
+.gb-key-button:insensitive { color: rgba(255, 255, 255, 0.35); }
+
+/* the figures: a button as in the top bar, styled by the theme, but on glass */
+#panel.gb-figures { background-color: transparent; height: auto; padding: 0 8px; }
+#panel.gb-figures .panel-button { -natural-hpadding: 8px; -minimum-hpadding: 4px; font-weight: normal; color: #ffffff; margin: 6px 0; }
+.gb-figures .gb-claude { margin-left: 14px; margin-right: 5px; }
+
+/* Alt+Tab */
+.gb-windows { padding: 14px; spacing: 6px; color: #ffffff; }
+.gb-windows-row { spacing: 6px; }
+.gb-window { padding: 10px; border-radius: 14px; border: 2px solid transparent; }
+.gb-window:checked { background-color: rgba(255, 255, 255, 0.16); border-color: #4da3ff; }
